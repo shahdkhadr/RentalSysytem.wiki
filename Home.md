@@ -48,3 +48,29 @@ For a visual overview of the system architecture, you can view the UML diagram ð
 |               |-- tests
 |-- pom.xml
 |-- README.md
+---
+
+## Getting Started
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- **Java JDK 17** or higher
+- **Maven** (for dependency management)
+- **MySQL** (for database)
+- **IntelliJ IDEA** (for development)
+
+### Setup Instructions
+1. **Clone the Repository**
+    ```bash
+    git clone https://github.com/shahdkhadr/RentalSysytem.git
+2. **Install Dependencies**
+    Use Maven to install all the dependencies required for the project.
+
+    ```bash
+    mvn clean install
+    ```
+
+
+For a full list of available API endpoints and their usage, please refer to the [API Documentation]().
