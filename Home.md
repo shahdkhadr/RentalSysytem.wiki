@@ -47,9 +47,7 @@ For a visual overview of the system architecture, you can view the UML diagram ð
 |           |-- com/rentalsystem
 |               |-- tests
 |-- pom.xml
-|-- README.md
-
----
+|-- README.md---
 
 ## Getting Started
 
