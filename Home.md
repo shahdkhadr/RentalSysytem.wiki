@@ -30,24 +30,7 @@ For a visual overview of the system architecture, you can view the UML diagram ð
 
 ---
 
-## Repository Structure
 
-```bash
-|-- src
-|   |-- main
-|   |   |-- java
-|   |   |   |-- com/rentalsystem
-|   |   |   |   |-- controller
-|   |   |   |   |-- model
-|   |   |   |   |-- repository
-|   |   |   |   |-- service
-|   |-- test
-|       |-- java
-|           |-- com/rentalsystem
-|               |-- tests
-|-- pom.xml
-|-- README.md
----
 
 ## Getting Started
 
@@ -78,4 +61,22 @@ Make sure you have the following installed:
 For a full list of available API endpoints and their usage, please refer to the [API Documentation]().
 
 
+## Repository Structure
+
+```bash
+|-- src
+|   |-- main
+|   |   |-- java
+|   |   |   |-- com/rentalsystem
+|   |   |   |   |-- controller
+|   |   |   |   |-- model
+|   |   |   |   |-- repository
+|   |   |   |   |-- service
+|   |-- test
+|       |-- java
+|           |-- com/rentalsystem
+|               |-- tests
+|-- pom.xml
+|-- README.md
+---
 
