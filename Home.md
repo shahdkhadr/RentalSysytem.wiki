@@ -1,0 +1,50 @@
+# Car Rental System Backend
+
+## Overview
+
+The Car Rental System is a comprehensive backend solution that manages car rentals, customers, reservations, and payment processing. This project is developed using **Spring** and **Spring Boot** to ensure scalability and efficient handling of large amounts of data. The system provides essential functionalities for managing rental cars, user accounts, and bookings while maintaining data security and integrity.
+
+## Technologies Used
+- **Java**
+- **Spring Framework**
+- **Spring Boot**
+- **IntelliJ IDEA**
+- **MySQL** (for database)
+
+## Key Features
+- **User Authentication**: Secure login and registration for customers and admins.
+- **Car Management**: Add, update, and remove cars from the fleet.
+- **Reservation System**: Allows users to search for available cars, make reservations, and manage their bookings.
+- **Payment Processing**: Integration for handling rental payments.
+- **Admin Panel**: Manage cars, users, reservations, and reporting.
+- **Services**: Allow the user to request specific feature for the reservation. 
+- **Notification**: Keeps customers informed with notifications for booking confirmations, cancellations, due dates, and reminders.
+
+
+## Developers
+- Shahd Khader
+- Abdallah Al Sholi
+
+## UML Diagram
+
+For a visual overview of the system architecture, you can view the UML diagram 👉🏻[here](https://drive.google.com/file/d/1CmrfsILrOAQLNmgugaH4JFNJBqGSfIIs/view?usp=sharing).
+
+---
+
+## Repository Structure
+
+```bash
+|-- src
+|   |-- main
+|   |   |-- java
+|   |   |   |-- com/rentalsystem
+|   |   |   |   |-- controller
+|   |   |   |   |-- model
+|   |   |   |   |-- repository
+|   |   |   |   |-- service
+|   |-- test
+|       |-- java
+|           |-- com/rentalsystem
+|               |-- tests
+|-- pom.xml
+|-- README.md
