@@ -48,6 +48,7 @@ For a visual overview of the system architecture, you can view the UML diagram ð
 |               |-- tests
 |-- pom.xml
 |-- README.md
+
 ---
 
 ## Getting Started
